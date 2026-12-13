@@ -1,8 +1,8 @@
 class Orbita < Formula
   desc "MacBook notch status bar for AeroSpace workspaces and system widgets"
   homepage "https://github.com/fsmiamoto/orbita"
-  url "https://github.com/fsmiamoto/orbita/archive/refs/tags/v0.3.0.tar.gz"
-  sha256 "2ad712249dc130c5dc1ef5053ad4843ec99ffa18ff3a51f946d370203953aee3"
+  url "https://github.com/fsmiamoto/orbita/archive/refs/tags/v0.4.0.tar.gz"
+  sha256 "055f74c0feaaff00bc491ca18cb9e4b015fdd99a8a5fc3037762af24f2a99db4"
 
   depends_on macos: :sequoia
 
