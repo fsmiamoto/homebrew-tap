@@ -1,6 +1,6 @@
 cask "orbita" do
-  version "0.10.0"
-  sha256 "fde45eb1f17682d21cdf7d7e4fe88762076b74ed7297c01967ee87f62c60ffbd"
+  version "0.11.0"
+  sha256 "0e061d30e904213ea3406202d0d9b34c826c5801444fd65d650cf9540c85972c"
 
   url "https://github.com/fsmiamoto/orbita/releases/download/v#{version}/orbita-#{version}-cask-arm64.zip"
   name "Orbita"
